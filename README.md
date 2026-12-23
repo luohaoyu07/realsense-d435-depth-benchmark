@@ -1,4 +1,4 @@
-# realsense-d435-measurement-notes
+# realsense-d435-depth-benchmark
 
 一台 Intel RealSense D435 在室内 3–6 m 场景下的实测记录：单视角深度建图、暗室参数噪声标定与 30 分钟温漂、点云物体级 3D 坐标管线、自算 SGBM 立体 vs 出厂深度、深度-彩色对齐、DepthAnythingV2 单目度量深度对照，以及一个负结果（用 MDE 补洞做物体级聚类）。
 
@@ -73,7 +73,7 @@ pip install -r requirements.txt        # torch/transformers 仅 15_mde_compare �
 如果这些实测数字帮到你，引用请写：
 
 ```
-luohaoyu07. realsense-d435-measurement-notes: RealSense D435 measurement experiments (single-view mapping,
+luohaoyu07. realsense-d435-depth-benchmark: RealSense D435 measurement experiments (single-view mapping,
 parameter/noise calibration, object-level 3D pipeline, SGBM vs factory depth, depth-color alignment,
-DepthAnythingV2 comparison). GitHub, 2026. https://github.com/luohaoyu07/realsense-d435-measurement-notes
+DepthAnythingV2 comparison). GitHub, 2026. https://github.com/luohaoyu07/realsense-d435-depth-benchmark
 ```
