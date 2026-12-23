@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+15_mde_compare/_model/
+15_mde_compare/data/color_median.png
+15_mde_compare/evidence/d435_vs_mde_depth_side_by_side.png
+.DS_Store

@@ -1,0 +1,2277 @@
+{
+  "device": {
+    "name": "RealSense D435",
+    "serial": "REDACTED",
+    "firmware": "5.17.0.9",
+    "usb": "3.2"
+  },
+  "sensors": [
+    {
+      "sensor": "Stereo Module",
+      "options": [
+        {
+          "option": "Exposure",
+          "name": "exposure",
+          "min": 1.0,
+          "max": 165000.0,
+          "step": 1.0,
+          "default": 8500.0,
+          "value": 8500.0,
+          "desc": null
+        },
+        {
+          "option": "Gain",
+          "name": "gain",
+          "min": 16.0,
+          "max": 248.0,
+          "step": 1.0,
+          "default": 16.0,
+          "value": 16.0,
+          "desc": null
+        },
+        {
+          "option": "Enable Auto Exposure",
+          "name": "enable_auto_exposure",
+          "min": 0.0,
+          "max": 1.0,
+          "step": 1.0,
+          "default": 1.0,
+          "value": 1.0,
+          "desc": null
+        },
+        {
+          "option": "Visual Preset",
+          "name": "visual_preset",
+          "min": 0.0,
+          "max": 7.0,
+          "step": 1.0,
+          "default": 0.0,
+          "value": 0.0,
+          "desc": "Custom"
+        },
+        {
+          "option": "Laser Power",
+          "name": "laser_power",
+          "min": 0.0,
+          "max": 360.0,
+          "step": 30.0,
+          "default": 150.0,
+          "value": 150.0,
+          "desc": null
+        },
+        {
+          "option": "Emitter Enabled",
+          "name": "emitter_enabled",
+          "min": 0.0,
+          "max": 2.0,
+          "step": 1.0,
+          "default": 1.0,
+          "value": 1.0,
+          "desc": "Laser"
+        },
+        {
+          "option": "Frames Queue Size",
+          "name": "frames_queue_size",
+          "min": 0.0,
+          "max": 32.0,
+          "step": 1.0,
+          "default": 16.0,
+          "value": 16.0,
+          "desc": null
+        },
+        {
+          "option": "Asic Temperature",
+          "error": "RuntimeError(\"object doesn't support option Asic Temperature\")"
+        },
+        {
+          "option": "Error Polling Enabled",
+          "name": "error_polling_enabled",
+          "min": 0.0,
+          "max": 1.0,
+          "step": 1.0,
+          "default": 0.0,
+          "value": 1.0,
+          "desc": "Enabled"
+        },
+        {
+          "option": "Projector Temperature",
+          "error": "RuntimeError(\"object doesn't support option Projector Temperature\")"
+        },
+        {
+          "option": "Output Trigger Enabled",
+          "name": "output_trigger_enabled",
+          "min": 0.0,
+          "max": 1.0,
+          "step": 1.0,
+          "default": 0.0,
+          "value": 0.0,
+          "desc": null
+        },
+        {
+          "option": "Depth Units",
+          "name": "depth_units",
+          "min": 9.999999974752427e-07,
+          "max": 0.009999999776482582,
+          "step": 9.999999974752427e-07,
+          "default": 0.0010000000474974513,
+          "value": 0.0010000000474974513,
+          "desc": null
+        },
+        {
+          "option": "Stereo Baseline",
+          "name": "stereo_baseline",
+          "min": 49.94609832763672,
+          "max": 49.94609832763672,
+          "step": 0.0,
+          "default": 49.94609832763672,
+          "value": 49.94609832763672,
+          "desc": null
+        },
+        {
+          "option": "Inter Cam Sync Mode",
+          "name": "inter_cam_sync_mode",
+          "min": 0.0,
+          "max": 260.0,
+          "step": 1.0,
+          "default": 0.0,
+          "value": 0.0,
+          "desc": null
+        },
+        {
+          "option": "Emitter On Off",
+          "name": "emitter_on_off",
+          "min": 0.0,
+          "max": 1.0,
+          "step": 1.0,
+          "default": 0.0,
+          "value": 0.0,
+          "desc": null
+        },
+        {
+          "option": "Global Time Enabled",
+          "name": "global_time_enabled",
+          "min": 0.0,
+          "max": 1.0,
+          "step": 1.0,
+          "default": 1.0,
+          "value": 1.0,
+          "desc": null
+        },
+        {
+          "option": "Emitter Always On",
+          "name": "emitter_always_on",
+          "min": 0.0,
+          "max": 1.0,
+          "step": 1.0,
+          "default": 0.0,
+          "value": 0.0,
+          "desc": null
+        },
+        {
+          "option": "Hdr Enabled",
+          "name": "hdr_enabled",
+          "min": 0.0,
+          "max": 1.0,
+          "step": 1.0,
+          "default": 0.0,
+          "value": 0.0,
+          "desc": null
+        },
+        {
+          "option": "Sequence Name",
+          "name": "sequence_name",
+          "min": 0.0,
+          "max": 3.0,
+          "step": 1.0,
+          "default": 1.0,
+          "value": 0.0,
+          "desc": "0"
+        },
+        {
+          "option": "Sequence Size",
+          "name": "sequence_size",
+          "min": 2.0,
+          "max": 2.0,
+          "step": 1.0,
+          "default": 2.0,
+          "value": 2.0,
+          "desc": "2"
+        },
+        {
+          "option": "Sequence Id",
+          "name": "sequence_id",
+          "min": 0.0,
+          "max": 2.0,
+          "step": 1.0,
+          "default": 0.0,
+          "value": 0.0,
+          "desc": "UVC"
+        },
+        {
+          "option": "Auto Exposure Limit",
+          "name": "auto_exposure_limit",
+          "min": 1.0,
+          "max": 165000.0,
+          "step": 1.0,
+          "default": 8500.0,
+          "value": 165000.0,
+          "desc": null
+        },
+        {
+          "option": "Auto Gain Limit",
+          "name": "auto_gain_limit",
+          "min": 16.0,
+          "max": 248.0,
+          "step": 1.0,
+          "default": 16.0,
+          "value": 248.0,
+          "desc": null
+        },
+        {
+          "option": "Auto Exposure Limit Toggle",
+          "name": "auto_exposure_limit_toggle",
+          "min": 0.0,
+          "max": 1.0,
+          "step": 1.0,
+          "default": 0.0,
+          "value": 0.0,
+          "desc": null
+        },
+        {
+          "option": "Auto Gain Limit Toggle",
+          "name": "auto_gain_limit_toggle",
+          "min": 0.0,
+          "max": 1.0,
+          "step": 1.0,
+          "default": 0.0,
+          "value": 0.0,
+          "desc": null
+        }
+      ],
+      "profiles": [
+        {
+          "stream": "Infrared 1",
+          "format": "format.y16",
+          "w": 1280,
+          "h": 800,
+          "fps": 25
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y16",
+          "w": 1280,
+          "h": 800,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 1280,
+          "h": 800,
+          "fps": 30
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 1280,
+          "h": 800,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 1280,
+          "h": 720,
+          "fps": 30
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 1280,
+          "h": 720,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 1280,
+          "h": 720,
+          "fps": 6
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 848,
+          "h": 480,
+          "fps": 90
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 848,
+          "h": 480,
+          "fps": 60
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 848,
+          "h": 480,
+          "fps": 30
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 848,
+          "h": 480,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 848,
+          "h": 480,
+          "fps": 6
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 848,
+          "h": 100,
+          "fps": 300
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 848,
+          "h": 100,
+          "fps": 100
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 640,
+          "h": 480,
+          "fps": 90
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 640,
+          "h": 480,
+          "fps": 60
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 640,
+          "h": 480,
+          "fps": 30
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 640,
+          "h": 480,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 640,
+          "h": 480,
+          "fps": 6
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y16",
+          "w": 640,
+          "h": 400,
+          "fps": 25
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y16",
+          "w": 640,
+          "h": 400,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 640,
+          "h": 360,
+          "fps": 90
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 640,
+          "h": 360,
+          "fps": 60
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 640,
+          "h": 360,
+          "fps": 30
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 640,
+          "h": 360,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 640,
+          "h": 360,
+          "fps": 6
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 480,
+          "h": 270,
+          "fps": 90
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 480,
+          "h": 270,
+          "fps": 60
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 480,
+          "h": 270,
+          "fps": 30
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 480,
+          "h": 270,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 480,
+          "h": 270,
+          "fps": 6
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 424,
+          "h": 240,
+          "fps": 90
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 424,
+          "h": 240,
+          "fps": 60
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 424,
+          "h": 240,
+          "fps": 30
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 424,
+          "h": 240,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 1",
+          "format": "format.y8",
+          "w": 424,
+          "h": 240,
+          "fps": 6
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y16",
+          "w": 1280,
+          "h": 800,
+          "fps": 25
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y16",
+          "w": 1280,
+          "h": 800,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 1280,
+          "h": 800,
+          "fps": 30
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 1280,
+          "h": 800,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 1280,
+          "h": 720,
+          "fps": 30
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 1280,
+          "h": 720,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 1280,
+          "h": 720,
+          "fps": 6
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 848,
+          "h": 480,
+          "fps": 90
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 848,
+          "h": 480,
+          "fps": 60
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 848,
+          "h": 480,
+          "fps": 30
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 848,
+          "h": 480,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 848,
+          "h": 480,
+          "fps": 6
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 848,
+          "h": 100,
+          "fps": 300
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 848,
+          "h": 100,
+          "fps": 100
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 640,
+          "h": 480,
+          "fps": 90
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 640,
+          "h": 480,
+          "fps": 60
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 640,
+          "h": 480,
+          "fps": 30
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 640,
+          "h": 480,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 640,
+          "h": 480,
+          "fps": 6
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y16",
+          "w": 640,
+          "h": 400,
+          "fps": 25
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y16",
+          "w": 640,
+          "h": 400,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 640,
+          "h": 360,
+          "fps": 90
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 640,
+          "h": 360,
+          "fps": 60
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 640,
+          "h": 360,
+          "fps": 30
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 640,
+          "h": 360,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 640,
+          "h": 360,
+          "fps": 6
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 480,
+          "h": 270,
+          "fps": 90
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 480,
+          "h": 270,
+          "fps": 60
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 480,
+          "h": 270,
+          "fps": 30
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 480,
+          "h": 270,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 480,
+          "h": 270,
+          "fps": 6
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 424,
+          "h": 240,
+          "fps": 90
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 424,
+          "h": 240,
+          "fps": 60
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 424,
+          "h": 240,
+          "fps": 30
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 424,
+          "h": 240,
+          "fps": 15
+        },
+        {
+          "stream": "Infrared 2",
+          "format": "format.y8",
+          "w": 424,
+          "h": 240,
+          "fps": 6
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 1280,
+          "h": 720,
+          "fps": 30
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 1280,
+          "h": 720,
+          "fps": 15
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 1280,
+          "h": 720,
+          "fps": 6
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 848,
+          "h": 480,
+          "fps": 90
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 848,
+          "h": 480,
+          "fps": 60
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 848,
+          "h": 480,
+          "fps": 30
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 848,
+          "h": 480,
+          "fps": 15
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 848,
+          "h": 480,
+          "fps": 6
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 848,
+          "h": 100,
+          "fps": 300
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 848,
+          "h": 100,
+          "fps": 100
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 640,
+          "h": 480,
+          "fps": 90
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 640,
+          "h": 480,
+          "fps": 60
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 640,
+          "h": 480,
+          "fps": 30
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 640,
+          "h": 480,
+          "fps": 15
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 640,
+          "h": 480,
+          "fps": 6
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 640,
+          "h": 360,
+          "fps": 90
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 640,
+          "h": 360,
+          "fps": 60
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 640,
+          "h": 360,
+          "fps": 30
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 640,
+          "h": 360,
+          "fps": 15
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 640,
+          "h": 360,
+          "fps": 6
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 480,
+          "h": 270,
+          "fps": 90
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 480,
+          "h": 270,
+          "fps": 60
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 480,
+          "h": 270,
+          "fps": 30
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 480,
+          "h": 270,
+          "fps": 15
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 480,
+          "h": 270,
+          "fps": 6
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 424,
+          "h": 240,
+          "fps": 90
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 424,
+          "h": 240,
+          "fps": 60
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 424,
+          "h": 240,
+          "fps": 30
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 424,
+          "h": 240,
+          "fps": 15
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 424,
+          "h": 240,
+          "fps": 6
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 256,
+          "h": 144,
+          "fps": 300
+        },
+        {
+          "stream": "Depth",
+          "format": "format.z16",
+          "w": 256,
+          "h": 144,
+          "fps": 90
+        }
+      ]
+    },
+    {
+      "sensor": "RGB Camera",
+      "options": [
+        {
+          "option": "Backlight Compensation",
+          "name": "backlight_compensation",
+          "min": 0.0,
+          "max": 1.0,
+          "step": 1.0,
+          "default": 0.0,
+          "value": 0.0,
+          "desc": null
+        },
+        {
+          "option": "Brightness",
+          "name": "brightness",
+          "min": -64.0,
+          "max": 64.0,
+          "step": 1.0,
+          "default": 0.0,
+          "value": 0.0,
+          "desc": null
+        },
+        {
+          "option": "Contrast",
+          "name": "contrast",
+          "min": 0.0,
+          "max": 100.0,
+          "step": 1.0,
+          "default": 50.0,
+          "value": 50.0,
+          "desc": null
+        },
+        {
+          "option": "Exposure",
+          "name": "exposure",
+          "min": 1.0,
+          "max": 10000.0,
+          "step": 1.0,
+          "default": 156.0,
+          "value": 156.0,
+          "desc": null
+        },
+        {
+          "option": "Gain",
+          "name": "gain",
+          "min": 0.0,
+          "max": 128.0,
+          "step": 1.0,
+          "default": 64.0,
+          "value": 64.0,
+          "desc": null
+        },
+        {
+          "option": "Gamma",
+          "name": "gamma",
+          "min": 100.0,
+          "max": 500.0,
+          "step": 1.0,
+          "default": 300.0,
+          "value": 300.0,
+          "desc": null
+        },
+        {
+          "option": "Hue",
+          "name": "hue",
+          "min": -180.0,
+          "max": 180.0,
+          "step": 1.0,
+          "default": 0.0,
+          "value": 0.0,
+          "desc": null
+        },
+        {
+          "option": "Saturation",
+          "name": "saturation",
+          "min": 0.0,
+          "max": 100.0,
+          "step": 1.0,
+          "default": 64.0,
+          "value": 64.0,
+          "desc": null
+        },
+        {
+          "option": "Sharpness",
+          "name": "sharpness",
+          "min": 0.0,
+          "max": 100.0,
+          "step": 1.0,
+          "default": 50.0,
+          "value": 50.0,
+          "desc": null
+        },
+        {
+          "option": "White Balance",
+          "name": "white_balance",
+          "min": 2800.0,
+          "max": 6500.0,
+          "step": 10.0,
+          "default": 4600.0,
+          "value": 4600.0,
+          "desc": null
+        },
+        {
+          "option": "Enable Auto Exposure",
+          "name": "enable_auto_exposure",
+          "min": 0.0,
+          "max": 1.0,
+          "step": 1.0,
+          "default": 1.0,
+          "value": 1.0,
+          "desc": null
+        },
+        {
+          "option": "Enable Auto White Balance",
+          "name": "enable_auto_white_balance",
+          "min": 0.0,
+          "max": 1.0,
+          "step": 1.0,
+          "default": 1.0,
+          "value": 1.0,
+          "desc": null
+        },
+        {
+          "option": "Frames Queue Size",
+          "name": "frames_queue_size",
+          "min": 0.0,
+          "max": 32.0,
+          "step": 1.0,
+          "default": 16.0,
+          "value": 16.0,
+          "desc": null
+        },
+        {
+          "option": "Power Line Frequency",
+          "name": "power_line_frequency",
+          "min": 0.0,
+          "max": 3.0,
+          "step": 1.0,
+          "default": 3.0,
+          "value": 3.0,
+          "desc": "Auto"
+        },
+        {
+          "option": "Auto Exposure Priority",
+          "name": "auto_exposure_priority",
+          "min": 0.0,
+          "max": 1.0,
+          "step": 1.0,
+          "default": 0.0,
+          "value": 0.0,
+          "desc": null
+        },
+        {
+          "option": "Global Time Enabled",
+          "name": "global_time_enabled",
+          "min": 0.0,
+          "max": 1.0,
+          "step": 1.0,
+          "default": 1.0,
+          "value": 1.0,
+          "desc": null
+        }
+      ],
+      "profiles": [
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 1920,
+          "h": 1080,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 1920,
+          "h": 1080,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 1920,
+          "h": 1080,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.raw16",
+          "w": 1920,
+          "h": 1080,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 1920,
+          "h": 1080,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 1920,
+          "h": 1080,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 1920,
+          "h": 1080,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 1920,
+          "h": 1080,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 1920,
+          "h": 1080,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 1920,
+          "h": 1080,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 1920,
+          "h": 1080,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 1920,
+          "h": 1080,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 1920,
+          "h": 1080,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 1920,
+          "h": 1080,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 1920,
+          "h": 1080,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 1920,
+          "h": 1080,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 1280,
+          "h": 720,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 1280,
+          "h": 720,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 1280,
+          "h": 720,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 1280,
+          "h": 720,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 1280,
+          "h": 720,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 1280,
+          "h": 720,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 1280,
+          "h": 720,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 1280,
+          "h": 720,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 1280,
+          "h": 720,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 1280,
+          "h": 720,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 1280,
+          "h": 720,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 1280,
+          "h": 720,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 1280,
+          "h": 720,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 1280,
+          "h": 720,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 1280,
+          "h": 720,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 960,
+          "h": 540,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 960,
+          "h": 540,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 960,
+          "h": 540,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 960,
+          "h": 540,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 960,
+          "h": 540,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 960,
+          "h": 540,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 960,
+          "h": 540,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 960,
+          "h": 540,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 960,
+          "h": 540,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 960,
+          "h": 540,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 960,
+          "h": 540,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 960,
+          "h": 540,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 960,
+          "h": 540,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 960,
+          "h": 540,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 960,
+          "h": 540,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 960,
+          "h": 540,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 960,
+          "h": 540,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 960,
+          "h": 540,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 960,
+          "h": 540,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 960,
+          "h": 540,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 848,
+          "h": 480,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 848,
+          "h": 480,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 848,
+          "h": 480,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 848,
+          "h": 480,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 848,
+          "h": 480,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 848,
+          "h": 480,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 848,
+          "h": 480,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 848,
+          "h": 480,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 848,
+          "h": 480,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 848,
+          "h": 480,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 848,
+          "h": 480,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 848,
+          "h": 480,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 848,
+          "h": 480,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 848,
+          "h": 480,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 848,
+          "h": 480,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 848,
+          "h": 480,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 848,
+          "h": 480,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 848,
+          "h": 480,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 848,
+          "h": 480,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 848,
+          "h": 480,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 640,
+          "h": 480,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 640,
+          "h": 480,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 640,
+          "h": 480,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 640,
+          "h": 480,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 640,
+          "h": 480,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 640,
+          "h": 480,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 640,
+          "h": 480,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 640,
+          "h": 480,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 640,
+          "h": 480,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 640,
+          "h": 480,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 640,
+          "h": 480,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 640,
+          "h": 480,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 640,
+          "h": 480,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 640,
+          "h": 480,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 640,
+          "h": 480,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 640,
+          "h": 480,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 640,
+          "h": 480,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 640,
+          "h": 480,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 640,
+          "h": 480,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 640,
+          "h": 480,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 640,
+          "h": 360,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 640,
+          "h": 360,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 640,
+          "h": 360,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 640,
+          "h": 360,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 640,
+          "h": 360,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 640,
+          "h": 360,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 640,
+          "h": 360,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 640,
+          "h": 360,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 640,
+          "h": 360,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 640,
+          "h": 360,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 640,
+          "h": 360,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 640,
+          "h": 360,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 640,
+          "h": 360,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 640,
+          "h": 360,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 640,
+          "h": 360,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 640,
+          "h": 360,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 640,
+          "h": 360,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 640,
+          "h": 360,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 640,
+          "h": 360,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 640,
+          "h": 360,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 424,
+          "h": 240,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 424,
+          "h": 240,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 424,
+          "h": 240,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 424,
+          "h": 240,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 424,
+          "h": 240,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 424,
+          "h": 240,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 424,
+          "h": 240,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 424,
+          "h": 240,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 424,
+          "h": 240,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 424,
+          "h": 240,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 424,
+          "h": 240,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 424,
+          "h": 240,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 424,
+          "h": 240,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 424,
+          "h": 240,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 424,
+          "h": 240,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 424,
+          "h": 240,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 424,
+          "h": 240,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 424,
+          "h": 240,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 424,
+          "h": 240,
+          "fps": 15
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 424,
+          "h": 240,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 320,
+          "h": 240,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 320,
+          "h": 240,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 320,
+          "h": 240,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 320,
+          "h": 240,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 320,
+          "h": 240,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 320,
+          "h": 240,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 320,
+          "h": 240,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 320,
+          "h": 240,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 320,
+          "h": 240,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 320,
+          "h": 240,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 320,
+          "h": 240,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 320,
+          "h": 240,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 320,
+          "h": 240,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 320,
+          "h": 240,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 320,
+          "h": 240,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 320,
+          "h": 180,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 320,
+          "h": 180,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgb8",
+          "w": 320,
+          "h": 180,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 320,
+          "h": 180,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 320,
+          "h": 180,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgra8",
+          "w": 320,
+          "h": 180,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 320,
+          "h": 180,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 320,
+          "h": 180,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.rgba8",
+          "w": 320,
+          "h": 180,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 320,
+          "h": 180,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 320,
+          "h": 180,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.bgr8",
+          "w": 320,
+          "h": 180,
+          "fps": 6
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 320,
+          "h": 180,
+          "fps": 60
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 320,
+          "h": 180,
+          "fps": 30
+        },
+        {
+          "stream": "Color",
+          "format": "format.yuyv",
+          "w": 320,
+          "h": 180,
+          "fps": 6
+        }
+      ]
+    }
+  ]
+}

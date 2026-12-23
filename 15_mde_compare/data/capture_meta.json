@@ -1,0 +1,15 @@
+{
+  "serial": "REDACTED",
+  "frames": 10,
+  "color_mean_bgr": 111.17,
+  "aligned_depth_valid_ratio": 0.7689,
+  "intrinsics": {
+    "fx": 606.6065673828125,
+    "fy": 605.6990966796875,
+    "ppx": 320.14263916015625,
+    "ppy": 255.037109375,
+    "w": 640,
+    "h": 480
+  },
+  "depth_scale": 0.0010000000474974513
+}

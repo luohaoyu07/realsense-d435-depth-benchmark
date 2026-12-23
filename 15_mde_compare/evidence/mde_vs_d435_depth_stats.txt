@@ -1,0 +1,80 @@
+{
+  "model": "depth-anything/Depth-Anything-V2-Metric-Indoor-Small-hf",
+  "params_note": "99,173,660 bytes safetensors",
+  "device": "cuda RTX 5070 Ti 16GB",
+  "elapsed_incl_load_s": 14.77,
+  "d435_valid_ratio": 0.7689,
+  "mde_dense_ratio": 1.0,
+  "mde_range_m": [
+    1.875,
+    12.49
+  ],
+  "d435_range_in_valid_m": [
+    0.202,
+    7.997
+  ],
+  "overall_vs_d435": {
+    "n_px": 161178,
+    "median_abs_err_m": 0.5167,
+    "rmse_m": 1.0878,
+    "bias_median_m": -0.0898,
+    "abs_rel_median": 0.0937,
+    "delta1_frac": 0.812
+  },
+  "by_d435_range": [
+    {
+      "n_px": 564,
+      "median_abs_err_m": 3.3637,
+      "rmse_m": 3.3464,
+      "bias_median_m": 3.3637,
+      "abs_rel_median": 10.9567,
+      "delta1_frac": 0.0,
+      "range_m": [
+        0.2,
+        2.0
+      ]
+    },
+    {
+      "n_px": 23492,
+      "median_abs_err_m": 0.5138,
+      "rmse_m": 0.9008,
+      "bias_median_m": 0.3163,
+      "abs_rel_median": 0.138,
+      "delta1_frac": 0.6114,
+      "range_m": [
+        2.0,
+        4.0
+      ]
+    },
+    {
+      "n_px": 75316,
+      "median_abs_err_m": 0.4107,
+      "rmse_m": 1.0229,
+      "bias_median_m": -0.1046,
+      "abs_rel_median": 0.0791,
+      "delta1_frac": 0.8683,
+      "range_m": [
+        4.0,
+        6.0
+      ]
+    },
+    {
+      "n_px": 61806,
+      "median_abs_err_m": 0.6865,
+      "rmse_m": 1.1833,
+      "bias_median_m": -0.2686,
+      "abs_rel_median": 0.1037,
+      "delta1_frac": 0.8272,
+      "range_m": [
+        6.0,
+        8.0
+      ]
+    }
+  ]
+}
+
+Columns: range_m | n_px | median_abs_err_m | rmse_m | bias_median_m | abs_rel_median | delta1_frac
+[0.2, 2.0] | 564 | 3.3637 | 3.3464 | 3.3637 | 10.9567 | 0.0
+[2.0, 4.0] | 23492 | 0.5138 | 0.9008 | 0.3163 | 0.138 | 0.6114
+[4.0, 6.0] | 75316 | 0.4107 | 1.0229 | -0.1046 | 0.0791 | 0.8683
+[6.0, 8.0] | 61806 | 0.6865 | 1.1833 | -0.2686 | 0.1037 | 0.8272

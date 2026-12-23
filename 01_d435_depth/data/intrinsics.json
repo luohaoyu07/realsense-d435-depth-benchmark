@@ -1,0 +1,43 @@
+{
+  "device": {
+    "name": "RealSense D435",
+    "serial": "REDACTED",
+    "firmware": "5.17.0.9",
+    "usb_type": "3.2"
+  },
+  "depth_scale_m_per_unit": 0.0010000000474974513,
+  "depth_width": 640,
+  "depth_height": 480,
+  "depth_fx": 387.3677978515625,
+  "depth_fy": 387.3677978515625,
+  "depth_ppx": 317.54931640625,
+  "depth_ppy": 236.3616180419922,
+  "depth_model": "distortion.brown_conrady",
+  "depth_coeffs": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "color_width": 640,
+  "color_height": 480,
+  "color_fx": 606.6065673828125,
+  "color_fy": 605.6990966796875,
+  "color_ppx": 320.14263916015625,
+  "color_ppy": 255.037109375,
+  "color_model": "distortion.inverse_brown_conrady",
+  "color_coeffs": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "frames_requested": 120,
+  "resolution": [
+    640,
+    480
+  ],
+  "fps": 30
+}

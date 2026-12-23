@@ -1,0 +1,16 @@
+mask_stats: {"valid_d435_px": 161178, "valid_mde_2_8m_px": 241887, "filled_by_mde_px": 90588, "filled_overall_gt_1.5m_px": 90588, "d435_only_gt_1.5m_px": 160614, "fusion_gt_1.5m_px": 251202}
+
+d435_only voxel=0.02 eps=0.04 plane=0.025 pts_raw=160614 voxel_pts=82310 sor_pts=71057 plane_inl=8511 rest=62546 clusters=43 diag_med=0.8954 diag_p90=1.8825 diag_max=2.5013 vol_med=0.09403 small_lt0.8m=18
+d435_only voxel=0.02 eps=0.06 plane=0.025 pts_raw=160614 voxel_pts=82310 sor_pts=71057 plane_inl=8511 rest=62546 clusters=19 diag_med=1.1124 diag_p90=2.6419 diag_max=9.4213 vol_med=0.08325 small_lt0.8m=4
+mde_only voxel=0.02 eps=0.04 plane=0.025 pts_raw=241887 voxel_pts=106293 sor_pts=96983 plane_inl=29772 rest=67211 clusters=34 diag_med=0.9405 diag_p90=3.1107 diag_max=4.1549 vol_med=0.04069 small_lt0.8m=15
+mde_only voxel=0.02 eps=0.06 plane=0.025 pts_raw=241887 voxel_pts=106293 sor_pts=96983 plane_inl=29772 rest=67211 clusters=23 diag_med=0.9475 diag_p90=3.9184 diag_max=4.3613 vol_med=0.03231 small_lt0.8m=10
+fusion voxel=0.02 eps=0.04 plane=0.025 pts_raw=251202 voxel_pts=108919 sor_pts=94294 plane_inl=23294 rest=71000 clusters=37 diag_med=1.0465 diag_p90=2.3539 diag_max=3.232 vol_med=0.06004 small_lt0.8m=15
+fusion voxel=0.02 eps=0.06 plane=0.025 pts_raw=251202 voxel_pts=108919 sor_pts=94294 plane_inl=23294 rest=71000 clusters=20 diag_med=0.9389 diag_p90=2.7353 diag_max=10.1807 vol_med=0.0611 small_lt0.8m=6
+
+Top clusters (first 3 per record):
+- d435_only eps=0.04: n=6214 c=[1.2602, 0.3884, 4.0828] ext=[2.0889, 1.1121, 0.8102]; n=2777 c=[-2.559, -2.5034, 6.5742] ext=[2.0099, 1.0196, 0.6224]; n=2711 c=[1.5837, -0.777, 5.0923] ext=[1.6308, 1.0295, 0.6292]
+- d435_only eps=0.06: n=43003 c=[-0.3385, -1.3634, 6.3647] ext=[7.9845, 3.961, 3.0526]; n=4773 c=[-2.1033, -0.0556, 4.5944] ext=[2.032, 2.1159, 0.718]; n=1950 c=[2.0414, -2.5211, 6.5026] ext=[2.3644, 0.855, 0.409]
+- mde_only eps=0.04: n=15273 c=[0.8807, 0.3293, 4.3868] ext=[3.4444, 2.0895, 1.0165]; n=9516 c=[0.1314, -1.0218, 5.6632] ext=[2.7767, 1.022, 0.7598]; n=7758 c=[-2.0047, -2.4693, 7.0954] ext=[3.0984, 2.0861, 0.431]
+- mde_only eps=0.06: n=18512 c=[0.9895, 0.3153, 4.5026] ext=[3.6467, 2.1814, 0.9817]; n=9537 c=[0.1316, -1.0219, 5.6634] ext=[2.7767, 1.0209, 0.7602]; n=9110 c=[1.6677, -2.1539, 6.4836] ext=[3.3792, 2.144, 0.6362]
+- fusion eps=0.04: n=7644 c=[0.158, -0.5193, 5.9784] ext=[2.5425, 1.5914, 1.2037]; n=6213 c=[0.2204, -1.8147, 5.8929] ext=[1.8038, 1.1965, 1.0005]; n=4891 c=[1.7486, 0.1793, 3.9739] ext=[1.9749, 1.2492, 0.7247]
+- fusion eps=0.06: n=47720 c=[0.3539, -1.8884, 6.4184] ext=[8.1998, 5.2301, 3.0094]; n=5981 c=[1.956, -2.0373, 6.5426] ext=[3.2314, 1.3851, 0.8509]; n=4705 c=[-2.2806, 0.0231, 5.0711] ext=[1.9724, 1.6122, 0.6827]

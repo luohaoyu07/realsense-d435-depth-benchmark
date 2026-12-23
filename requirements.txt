@@ -1,0 +1,11 @@
+numpy
+scipy
+opencv-python-headless
+matplotlib
+pyrealsense2
+trimesh
+pillow
+
+# Only needed by 15_mde_compare (MDE inference)
+torch
+transformers

@@ -1,0 +1,37 @@
+{
+  "device": {
+    "serial": "REDACTED"
+  },
+  "aligned_depth_intrinsics": {
+    "fx": 606.6065673828125,
+    "fy": 605.6990966796875,
+    "ppx": 320.14263916015625,
+    "ppy": 255.037109375,
+    "w": 640,
+    "h": 480
+  },
+  "color_intrinsics_raw": {
+    "fx": 606.6065673828125,
+    "fy": 605.6990966796875,
+    "ppx": 320.14263916015625,
+    "ppy": 255.037109375,
+    "w": 640,
+    "h": 480
+  },
+  "frames": 30,
+  "depth_scale": 0.0010000000474974513,
+  "color_mean_bgr": 109.1,
+  "color_median_bgr": 104.0,
+  "aligned_valid_ratio": 0.75905,
+  "points_within_0.2_8m": 145062,
+  "alignment": {
+    "edge_threshold_m_per_px": 0.5,
+    "depth_edge_pixels": 42223,
+    "canny_edge_pixels": 19802,
+    "median_px_to_nearest_color_edge": 4.0,
+    "p75_px_to_nearest_color_edge": 9.197,
+    "frac_within_2px": 0.3551,
+    "frac_within_5px": 0.5923,
+    "control_random_px_median": 7.591
+  }
+}
